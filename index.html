@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TYBBI Semester 5 Mumbai University Study Portal">
+  <title>TYBBI Sem 5 | Mumbai University</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="logo">BBI</div>
+      <div><strong>TYBBI • SEM 5</strong><span>Mumbai University Study Portal</span></div>
+    </div>
+    <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">☾</button>
+  </header>
+
+  <aside class="sidebar" id="sidebar">
+    <nav>
+      <a href="#home" class="active">⌂ <span>Dashboard</span></a>
+      <a href="#subjects">▣ <span>Subjects</span></a>
+      <a href="#syllabus">☷ <span>Syllabus</span></a>
+      <a href="#pyq">▤ <span>Question Papers</span></a>
+      <a href="#exam">★ <span>Exam Prep</span></a>
+      <a href="#calculator">∑ <span>CGPA Calculator</span></a>
+      <a href="#resources">↗ <span>Resources</span></a>
+      <a href="#about">ⓘ <span>About</span></a>
+    </nav>
+  </aside>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <p class="eyebrow">B.Com. Banking & Insurance</p>
+        <h1>Semester 5<br><span>Study Hub</span></h1>
+        <p class="hero-text">One clean place for your Mumbai University TYBBI Semester 5 syllabus, subjects, units, previous papers, exam strategy and study tools.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#subjects">Explore Subjects →</a>
+          <a class="btn ghost" href="#pyq">Practice PYQs</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <div class="ring"><b>20</b><small>Credits</small></div>
+        <div class="hero-stat"><strong>6</strong><span>Electives<br><small>Choose any 4</small></span></div>
+        <div class="hero-stat"><strong>2</strong><span>Core + AEC<br><small>International Banking & Research</small></span></div>
+      </div>
+    </section>
+
+    <section class="notice">
+      <span>✓</span>
+      <div><strong>University syllabus reference</strong><p>This portal is structured around the University of Mumbai TYBBI Semester V syllabus under the Choice Based Credit, Grading and Semester System. Always cross-check your college's latest circular/syllabus before exams.</p></div>
+    </section>
+
+    <section id="subjects">
+      <div class="section-head">
+        <div><p class="eyebrow">Your papers</p><h2>Semester 5 Subjects</h2></div>
+        <input id="subjectSearch" type="search" placeholder="Search subjects...">
+      </div>
+      <div class="subject-grid" id="subjectGrid"></div>
+    </section>
+
+    <section id="syllabus">
+      <div class="section-head">
+        <div><p class="eyebrow">University scope</p><h2>Detailed Syllabus</h2></div>
+        <select id="syllabusFilter"><option value="all">All subjects</option><option value="elective">Electives</option><option value="core">Core</option><option value="aec">AEC</option></select>
+      </div>
+      <div id="syllabusList"></div>
+    </section>
+
+    <section id="pyq">
+      <div class="section-head">
+        <div><p class="eyebrow">Practice</p><h2>Previous Question Papers</h2></div>
+      </div>
+      <div class="pyq-banner">
+        <div><span class="big-icon">📚</span><div><h3>Use the latest papers first</h3><p>Practice 2026 and 2025 papers, then compare repeated topics across years.</p></div></div>
+        <a class="btn primary" target="_blank" rel="noopener" href="https://www.munotes.in/question-papers/BCom-in-Banking-and-Insurance-BCBI/Sem-V/March-2026/">Open Sem 5 Papers ↗</a>
+      </div>
+      <div class="pyq-grid" id="pyqGrid"></div>
+    </section>
+
+    <section id="exam">
+      <div class="section-head"><div><p class="eyebrow">Score better</p><h2>Exam Preparation</h2></div></div>
+      <div class="prep-grid">
+        <article class="prep-card"><span>01</span><h3>Start with the syllabus</h3><p>Tick each module after completing it. Do not study only from random notes.</p></article>
+        <article class="prep-card"><span>02</span><h3>Make a PYQ list</h3><p>Mark questions that repeat. Give extra revision time to definitions, differences, short notes and practical problems.</p></article>
+        <article class="prep-card"><span>03</span><h3>Write timed answers</h3><p>Practice full-length answers with headings, points, examples and proper conclusions.</p></article>
+        <article class="prep-card"><span>04</span><h3>Final revision</h3><p>Last revision should focus on formulas, keywords, charts, important provisions and your PYQ checklist.</p></article>
+      </div>
+      <div class="checklist">
+        <h3>My revision checklist</h3>
+        <div id="checklist"></div>
+      </div>
+    </section>
+
+    <section id="calculator">
+      <div class="section-head"><div><p class="eyebrow">Study tool</p><h2>CGPA / Percentage Helper</h2></div></div>
+      <div class="calc-card">
+        <div><p>Enter up to 6 subject grades (10-point scale). This is a personal study estimate, not an official University of Mumbai grade conversion.</p></div>
+        <div class="grade-inputs" id="gradeInputs"></div>
+        <div class="calc-result"><span>Average Grade Point</span><strong id="cgpaResult">0.00</strong></div>
+      </div>
+    </section>
+
+    <section id="resources">
+      <div class="section-head"><div><p class="eyebrow">Useful links</p><h2>Official & Study Resources</h2></div></div>
+      <div class="resource-grid">
+        <a class="resource" target="_blank" rel="noopener" href="https://old.mu.ac.in/wp-content/uploads/2016/06/4.45-BBI_Semester_V_and_VI_Syllabus_to_be_implememnted_2018_20191.pdf"><span>MU</span><div><strong>University of Mumbai BBI Syllabus PDF</strong><small>Semester V & VI official syllabus reference</small></div>↗</a>
+        <a class="resource" target="_blank" rel="noopener" href="https://mu.ac.in/examination/timetable-for-winter-2025"><span>MU</span><div><strong>Mumbai University Examination</strong><small>Official examination/timetable area</small></div>↗</a>
+        <a class="resource" target="_blank" rel="noopener" href="https://www.muquestionpapers.com/commerce/bcom-banking-and-insurance/semester-5"><span>QP</span><div><strong>BBI Sem 5 Question Papers</strong><small>Past-paper index for practice</small></div>↗</a>
+        <a class="resource" target="_blank" rel="noopener" href="https://www.munotes.in/question-papers/BCom-in-Banking-and-Insurance-BCBI/Sem-V/March-2026/"><span>QP</span><div><strong>TYBBI Sem 5 March 2026 Papers</strong><small>Recent paper collection</small></div>↗</a>
+      </div>
+    </section>
+
+
+    <section id="motivation">
+      <div class="section-head">
+        <div><p class="eyebrow">For Anushka 💜</p><h2>Motivation Corner</h2></div>
+      </div>
+      <div class="motivation-wrap">
+        <div class="quote-card">
+          <div class="quote-mark">“</div>
+          <p id="motivationQuote">You don't have to be perfect. Just keep going — one page, one topic, one step at a time.</p>
+          <strong>— Your Study Reminder</strong>
+          <button class="btn primary" id="newQuote">New Motivation ✨</button>
+        </div>
+        <div class="coach-card">
+          <span class="tag">AI STUDY COACH</span>
+          <h3>Ask anything about Sem 5</h3>
+          <p>Need a quick explanation, revision question, or exam tip? Ask the study coach.</p>
+          <div class="ai-chat" id="aiChat">
+            <div class="ai-msg">Hi Anushka! 👋 I'm your BBI Sem 5 study coach. Ask me a question.</div>
+          </div>
+          <div class="ai-input">
+            <input id="aiQuestion" type="text" placeholder="e.g. Explain foreign exchange risk...">
+            <button class="btn primary" id="askAI">Ask AI</button>
+          </div>
+          <small class="ai-note">Demo AI coach: answers common Sem 5 study questions locally. For full AI answers, connect an AI API.</small>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="about">
+      <div><p class="eyebrow">About this portal</p><h2>Built for TYBBI students</h2><p>This is a standalone front-end study website. It works offline for the dashboard, syllabus and tools. Internet is required for external University and question-paper links.</p></div>
+      <div class="mini-note"><strong>Important</strong><p>The University syllabus reference used here is the Mumbai University CBCGS TYBBI Sem V document effective from academic year 2018–19. If your college has shifted to a newer NEP/autonomous syllabus, use your college's latest syllabus instead.</p></div>
+    </section>
+
+    <footer>TYBBI Sem 5 Study Hub • Mumbai University • Made for study use</footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
